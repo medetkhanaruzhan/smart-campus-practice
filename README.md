@@ -20,7 +20,7 @@ This project was developed for a Software Engineering university assignment. It 
 | Team Member | Role & Responsibilities |
 | :--- | :--- |
 | **Aruzhan Medetkhan** | Repository Maintainer, Feature Author, and Test Reviewer |
-| **Akniet** | Regression Test Author and Feature Reviewer |
+| **Akniyet Bolatova** | Regression Test Author and Feature Reviewer |
 
 ---
 
