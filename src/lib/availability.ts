@@ -78,7 +78,7 @@ export function checkAvailability(input: AvailabilityInput): AvailabilityResult 
   }
 
   if (end - start > MAX_DURATION) {
-    return { available: false, reason: 'Booking cannot exceed 120 minutes.', reasonCode: 'EXCEEDS_MAX_DURATION' };
+    return { available: false, reason: 'Booking cannot exceed 120 minutes. Please select a shorter time interval.', reasonCode: 'EXCEEDS_MAX_DURATION' };
   }
 
   if (roomBlocked) {
