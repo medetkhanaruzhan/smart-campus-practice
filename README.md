@@ -15,7 +15,16 @@ This project was developed for a Software Engineering university assignment. It 
 
 ---
 
-## 2. Technologies Used
+## 2. Team Members & Responsibilities (Practice #13)
+
+| Team Member | Role & Responsibilities |
+| :--- | :--- |
+| **Aruzhan Medetkhan** | Repository Maintainer, Feature Author, and Test Reviewer |
+| **Akniet** | Regression Test Author and Feature Reviewer |
+
+---
+
+## 3. Technologies Used
 
 - **React 18** (`react`, `react-dom`): Component-based UI library.
 - **TypeScript 5** (`typescript`): Static type-checking and type-safe data modeling.
@@ -96,6 +105,12 @@ npm ci
 ### Available npm Scripts
 Run these commands from the project root:
 
+- **Start Local Development Server:**
+  ```bash
+  npm run dev
+  ```
+  Starts the Vite development server with Hot Module Replacement (HMR) for local interactive development.
+
 - **Run Automated Tests:**
   ```bash
   npm run test
@@ -161,15 +176,20 @@ The application is verified against six core acceptance criteria:
 All changes in the repository are verified through the four-command verification pipeline.
 
 ### Verification Results:
-- **`npm run test`:** **85 passed out of 85 tests** across 5 test suites (100% pass rate):
+- **`npm run test`:** **123 passed out of 123 tests** across 10 test files (100% pass rate):
   - `src/lib/booking.test.ts` (25 tests covering AC1–AC5 boundaries and immutability)
+  - `src/lib/contract.test.ts` (10 tests covering the common feature contract adapter)
   - `src/lib/requirements.test.ts` (9 tests covering blocked rooms and edge cases)
   - `src/lib/roomFilters.test.ts` (9 tests covering capacity and equipment filtering)
+  - `src/lib/assignment06-regression.test.ts` (8 tests covering AC1–AC5 regression scenarios)
+  - `src/lib/assignment06-task05.test.ts` (17 tests covering integer validation and `NaN` formatting)
   - `src/lib/explanation.test.ts` (32 tests covering mock LLM adapter, fallback templates, and R-02 reason codes)
   - `src/App.test.tsx` (10 tests covering UI workflows, room selection, and AC6 input validation)
+  - `src/App.assignment06.test.tsx` (2 tests covering UI contract alignment)
+  - `src/App.task05.test.tsx` (1 test covering empty input placeholder formatting)
 - **`npm run typecheck`:** **0 TypeScript errors**.
 - **`npm run lint`:** **0 ESLint errors and 0 warnings**.
-- **`npm run build`:** Builds cleanly into `dist/` ($165.43\text{ kB}$ JS bundle, $18.94\text{ kB}$ CSS).
+- **`npm run build`:** Builds cleanly into `dist/` ($165.70\text{ kB}$ JS bundle, $18.94\text{ kB}$ CSS).
 
 ---
 
