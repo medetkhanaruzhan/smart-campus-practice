@@ -76,7 +76,7 @@ describe('Practice #12 Common Contract — checkAvailabilityContract (T1–T8)',
     expect(res).toEqual({
       available: false,
       reasonCode: 'EXCEEDS_MAX_DURATION',
-      message: 'Booking cannot exceed 120 minutes.',
+      message: 'Booking cannot exceed 120 minutes. Please select a shorter time interval.',
     });
   });
 

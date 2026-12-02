@@ -98,7 +98,7 @@ describe('Smart Campus Room Availability — checkAvailability', () => {
       existingBookings: DEFAULT_BOOKINGS,
     });
     expect(result.available).toBe(false);
-    expect(result.reason).toBe('Booking cannot exceed 120 minutes.');
+    expect(result.reason).toBe('Booking cannot exceed 120 minutes. Please select a shorter time interval.');
   });
 
   // AC4: touching the start of an existing booking is allowed

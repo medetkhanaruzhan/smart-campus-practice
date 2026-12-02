@@ -365,7 +365,7 @@ describe('R-02 Regression — Structured Reason Codes and Decoupling', () => {
     const exceedsDuration = checkAvailability({ currentTime: 540, startTime: 600, endTime: 750, roomBlocked: false });
     expect(exceedsDuration.available).toBe(false);
     expect(exceedsDuration.reasonCode).toBe('EXCEEDS_MAX_DURATION');
-    expect(exceedsDuration.reason).toBe('Booking cannot exceed 120 minutes.');
+    expect(exceedsDuration.reason).toBe('Booking cannot exceed 120 minutes. Please select a shorter time interval.');
 
     // ROOM_BLOCKED
     const blocked = checkAvailability({ currentTime: 540, startTime: 660, endTime: 720, roomBlocked: true });
